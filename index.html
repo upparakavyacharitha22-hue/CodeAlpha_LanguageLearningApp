@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Language Learning App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-language"></i>
+Language Learning App
+</h1>
+
+<p>Learn Languages Easily Every Day</p>
+
+</header>
+
+<div class="dashboard">
+
+<div class="card-box">
+
+<i class="fa-solid fa-book"></i>
+
+<h3>Lessons</h3>
+
+<p id="lessonCount"></p>
+
+</div>
+
+<div class="card-box">
+
+<i class="fa-solid fa-star"></i>
+
+<h3>Score</h3>
+
+<p id="score">0</p>
+
+</div>
+
+<div class="card-box">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>Progress</h3>
+
+<p id="progressText">0%</p>
+
+</div>
+
+</div>
+
+<div class="language-select">
+
+<label>Select Language</label>
+
+<select id="language">
+
+<option value="spanish">Spanish</option>
+
+<option value="french">French</option>
+
+<option value="german">German</option>
+
+<option value="japanese">Japanese</option>
+
+</select>
+
+</div>
+
+<div class="categories">
+
+<button class="category active">
+
+<i class="fa-solid fa-book-open"></i>
+
+Vocabulary
+
+</button>
+
+<button class="category">
+
+<i class="fa-solid fa-pen"></i>
+
+Grammar
+
+</button>
+
+<button class="category">
+
+<i class="fa-solid fa-comments"></i>
+
+Phrases
+
+</button>
+
+</div>
+
+<div class="flashcard" id="flashcard">
+
+<div class="flash-inner">
+
+<div class="front">
+
+<h2 id="word">Hello</h2>
+
+<button id="flipBtn">
+
+Show Translation
+
+</button>
+
+</div>
+
+<div class="back">
+
+<h2 id="translation">Hola</h2>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="controls">
+
+<button id="prevBtn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Previous
+
+</button>
+
+<button id="speakBtn">
+
+<i class="fa-solid fa-volume-high"></i>
+
+Speak
+
+</button>
+
+<button id="nextBtn">
+
+Next
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+</div>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<section class="lesson">
+
+<h2>
+
+<i class="fa-solid fa-calendar-day"></i>
+
+Today's Lesson
+
+</h2>
+
+<p id="lesson">
+
+Learn five new words today.
+
+</p>
+
+</section>
+
+<section class="quiz">
+
+<h2>
+
+<i class="fa-solid fa-circle-question"></i>
+
+Quiz
+
+</h2>
+
+<p id="quizQuestion">
+
+Translate "Hello"
+
+</p>
+
+<input
+type="text"
+id="answer"
+placeholder="Enter translation">
+
+<button id="checkBtn">
+
+Check Answer
+
+</button>
+
+<p id="result"></p>
+
+</section>
+
+<footer>
+
+© 2026 Language Learning App
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
